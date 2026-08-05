@@ -14,6 +14,7 @@ const items = [
 
 const active = ref<string[]>(['overview'])
 const accordion_active = ref<string[]>([])
+const color_active = ref<string[]>(['overview'])   // 颜色区块独立展开状态,与多面板互不影响
 
 const collapse_code = `<KpCollapse v-model="active" :items="items" color="cyan">
   <template #panel-overview>概览内容</template>
@@ -80,7 +81,7 @@ const collapse_events: Record<string, string>[] = [
       <div>
         <span class="kp-label">颜色</span>
         <div class="kp-collapse-wrap">
-          <Collapse v-model="active" :items="items" color="magenta">
+          <Collapse v-model="color_active" :items="items" color="magenta">
             <template #panel-overview><p>&gt; 品红主题</p></template>
             <template #panel-network><p>&gt; 网络内容</p></template>
             <template #panel-log><p>&gt; 日志内容</p></template>
