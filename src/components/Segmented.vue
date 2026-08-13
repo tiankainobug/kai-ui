@@ -94,10 +94,10 @@ onUnmounted(() => window.removeEventListener('resize', on_resize))
 .kp-segmented.is-block { display: flex; width: 100%; }
 
 /* 颜色变量 */
-.kp-segmented--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: rgba(0, 240, 255, 0.12); }
-.kp-segmented--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: rgba(255, 46, 151, 0.12); }
-.kp-segmented--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: rgba(0, 255, 159, 0.12); }
-.kp-segmented--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); --kp-c-fill: rgba(255, 247, 0, 0.12); }
+.kp-segmented--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: var(--cyan-fill); }
+.kp-segmented--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: var(--magenta-fill); }
+.kp-segmented--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: var(--green-fill); }
+.kp-segmented--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); --kp-c-fill: var(--yellow-fill); }
 
 /* 导航容器:相对定位承载指示条 */
 .kp-segmented__nav {

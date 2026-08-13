@@ -179,10 +179,10 @@ const on_track_down = (e: PointerEvent) => {
 }
 
 /* 颜色变量 */
-.kp-slider--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: rgba(0, 240, 255, 0.35); }
-.kp-slider--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: rgba(255, 46, 151, 0.35); }
-.kp-slider--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: rgba(0, 255, 159, 0.35); }
-.kp-slider--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4), 0 0 28px rgba(255, 247, 0, 0.2); --kp-c-fill: rgba(255, 247, 0, 0.35); }
+.kp-slider--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: var(--cyan-half); }
+.kp-slider--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: var(--magenta-half); }
+.kp-slider--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: var(--green-half); }
+.kp-slider--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); --kp-c-fill: var(--yellow-half); }
 
 /* ========== 轨道 ========== */
 .kp-slider__track {

@@ -93,16 +93,16 @@ const width_val = () => (typeof props.width === 'number' ? props.width + 'px' : 
   border: 1px solid var(--kp-c);
   border-radius: var(--radius-md);
   background: var(--bg-elevated);
-  box-shadow: var(--kp-c-glow), 0 6px 20px rgba(0, 0, 0, 0.6);
+  box-shadow: var(--kp-c-glow), 0 6px 20px var(--shadow-drop);
   pointer-events: none;
   overflow: hidden;
 }
 
 /* 颜色变量 */
-.kp-popover__panel--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: rgba(0, 240, 255, 0.08); }
-.kp-popover__panel--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: rgba(255, 46, 151, 0.08); }
-.kp-popover__panel--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: rgba(0, 255, 159, 0.08); }
-.kp-popover__panel--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); --kp-c-fill: rgba(255, 247, 0, 0.08); }
+.kp-popover__panel--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: var(--cyan-fill-weak); }
+.kp-popover__panel--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: var(--magenta-fill-weak); }
+.kp-popover__panel--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: var(--green-fill-weak); }
+.kp-popover__panel--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); --kp-c-fill: var(--yellow-fill-weak); }
 
 /* 标题栏 */
 .kp-popover__title {

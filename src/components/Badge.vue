@@ -99,7 +99,7 @@ const display = computed(() => {
 .kp-badge__dot--cyan    { background: var(--neon-cyan);    box-shadow: var(--glow-cyan); }
 .kp-badge__dot--magenta { background: var(--neon-magenta); box-shadow: var(--glow-magenta); }
 .kp-badge__dot--green   { background: var(--neon-green);   box-shadow: var(--glow-green); }
-.kp-badge__dot--yellow  { background: var(--neon-yellow);  box-shadow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); color: var(--bg-base); }
+.kp-badge__dot--yellow  { background: var(--neon-yellow);  box-shadow: var(--glow-yellow); color: var(--bg-base); }
 .kp-badge__dot--red     { background: var(--neon-red);     box-shadow: var(--glow-red); }
 
 /* 内联模式去除发光过强,文字用霓虹色 */

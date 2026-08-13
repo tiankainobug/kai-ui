@@ -97,10 +97,10 @@ const handle_close = () => {
 }
 
 /* 颜色变量 */
-.kp-alert--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: rgba(0, 240, 255, 0.08); }
-.kp-alert--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: rgba(0, 255, 159, 0.08); }
-.kp-alert--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); --kp-c-fill: rgba(255, 247, 0, 0.08); }
-.kp-alert--red     { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red);     --kp-c-fill: rgba(255, 0, 60, 0.08); }
+.kp-alert--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: var(--cyan-fill-weak); }
+.kp-alert--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: var(--green-fill-weak); }
+.kp-alert--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); --kp-c-fill: var(--yellow-fill-weak); }
+.kp-alert--red     { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red);     --kp-c-fill: var(--red-fill-weak); }
 
 /* 左侧色条 */
 .kp-alert__bar {

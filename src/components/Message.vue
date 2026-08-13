@@ -58,14 +58,14 @@ const icons: Record<MessageType, string> = {
   font-family: var(--font-mono);
   font-size: 13px;
   color: var(--text-primary);
-  box-shadow: var(--kp-c-glow), 0 6px 20px rgba(0, 0, 0, 0.5);
+  box-shadow: var(--kp-c-glow), 0 6px 20px var(--mask-bg);
   pointer-events: auto;
 }
 
 /* 类型配色 */
 .kp-message--info    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-message--success { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-message--warning { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-message--warning { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 .kp-message--error   { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red); }
 
 /* 图标圆标 */

@@ -77,9 +77,9 @@ defineProps<{
   letter-spacing: 1px;
   text-transform: uppercase;
   color: var(--text-secondary);
-  background: rgba(0, 240, 255, 0.05);
+  background: var(--cyan-fill-weak);
   border-bottom: 1px solid var(--neon-cyan);
-  box-shadow: 0 1px 6px rgba(0, 240, 255, 0.15);
+  box-shadow: 0 1px 6px var(--cyan-fill);
   white-space: nowrap;
 }
 
@@ -94,7 +94,7 @@ defineProps<{
   border-bottom: none;
 }
 .api-table__table tbody tr:hover td {
-  background: rgba(0, 240, 255, 0.05);
+  background: var(--cyan-fill-weak);
 }
 
 /* 列高亮:属性名/插槽名/事件名 -> 青 */

@@ -101,7 +101,7 @@ const handle_clear = () => {
   align-items: center;
   width: 100%;
   background: var(--bg-input);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
   transition: border-color var(--transition-normal), box-shadow var(--transition-normal);
 }
@@ -109,16 +109,16 @@ const handle_clear = () => {
 /* 聚焦:边框变色 + 内外发光 */
 .kp-input:focus-within {
   border-color: var(--neon-cyan);
-  box-shadow: 0 0 6px rgba(0, 240, 255, 0.2), inset 0 0 6px rgba(0, 240, 255, 0.05);
+  box-shadow: 0 0 6px var(--cyan-fill-strong), inset 0 0 6px var(--cyan-fill-weak);
 }
 
 /* glow 变体:常态即发光 */
 .kp-input--glow {
   border-color: var(--neon-cyan);
-  box-shadow: 0 0 6px rgba(0, 240, 255, 0.25), inset 0 0 6px rgba(0, 240, 255, 0.05);
+  box-shadow: 0 0 6px var(--cyan-fill-strong), inset 0 0 6px var(--cyan-fill-weak);
 }
 .kp-input--glow:focus-within {
-  box-shadow: 0 0 10px rgba(0, 240, 255, 0.4), inset 0 0 8px rgba(0, 240, 255, 0.08);
+  box-shadow: 0 0 10px var(--cyan-half), inset 0 0 8px var(--cyan-fill);
 }
 
 /* ========== 输入框本体 ========== */
@@ -184,13 +184,13 @@ const handle_clear = () => {
 }
 .kp-input__clear:hover {
   color: var(--neon-red);
-  background: rgba(255, 0, 60, 0.15);
+  background: var(--red-fill);
 }
 
 /* ========== 错误态 ========== */
 .kp-input-wrap.is-error .kp-input {
   border-color: var(--neon-red);
-  box-shadow: 0 0 6px rgba(255, 0, 60, 0.2), inset 0 0 6px rgba(255, 0, 60, 0.05);
+  box-shadow: 0 0 6px var(--red-fill-strong), inset 0 0 6px var(--red-fill-weak);
 }
 .kp-input-wrap.is-error .kp-input__bar {
   width: 100%;
@@ -199,7 +199,7 @@ const handle_clear = () => {
 .kp-input__error {
   font-size: var(--font-size-xs);
   color: var(--neon-red);
-  text-shadow: 0 0 6px rgba(255, 0, 60, 0.5);
+  text-shadow: 0 0 6px var(--red-half);
 }
 
 /* ========== 禁用态 ========== */

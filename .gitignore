@@ -4,3 +4,9 @@ dist
 *.local
 .vscode/*
 !.vscode/extensions.json
+
+# Claude Code 本地工作目录
+.claude/
+
+# TS 增量构建缓存
+*.tsbuildinfo

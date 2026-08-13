@@ -122,7 +122,7 @@ const tooltip_events: Record<string, string>[] = [
 .kp-tooltip-btn:hover {
   border-color: var(--neon-cyan);
   color: var(--neon-cyan);
-  box-shadow: 0 0 8px rgba(0, 240, 255, 0.3);
+  box-shadow: 0 0 8px var(--cyan-fill-strong);
 }
 
 .kp-tooltip-rich {

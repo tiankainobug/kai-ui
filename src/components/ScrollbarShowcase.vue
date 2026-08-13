@@ -206,7 +206,7 @@ const events_rows: Record<string, string>[] = [
   width: 120px;
   height: 70px;
   flex-shrink: 0;
-  background: rgba(255, 46, 151, 0.08);
+  background: var(--magenta-fill-weak);
   border: 1px solid var(--neon-magenta);
   color: var(--neon-magenta);
   font-size: 12px;

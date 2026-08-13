@@ -1,34 +1,18 @@
 /* ==========================================================================
    Kai UI · 赛博朋克主题变量与全局样式
    字体:JetBrains Mono
+   主题:深色(默认) / 浅色(data-theme="light"),<html data-theme> 切换
+   ==========================================================================
+   变量分三段:
+   1) 共享 token:与主题无关(字体/圆角/间距/字号/动画/发光档位/霓虹半透明衍生)
+   2) 深色主题 :root[data-theme="dark"]
+   3) 浅色主题 :root[data-theme="light"]
    ========================================================================== */
 
+/* ---- 1. 共享 token(与主题无关) ---- */
 :root {
   /* ---- 字体 ---- */
   --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace;
-
-  /* ---- 背景色 ---- */
-  --bg-base: #07070d;
-  --bg-panel: #0f0f1a;
-  --bg-elevated: #16162a;
-  --bg-input: #0a0a14;
-
-  /* ---- 霓虹色 ---- */
-  --neon-cyan: #00f0ff;
-  --neon-magenta: #ff2e97;
-  --neon-yellow: #fff700;
-  --neon-green: #00ff9f;
-  --neon-purple: #b026ff;
-  --neon-red: #ff003c;
-
-  /* ---- 文字色 ---- */
-  --text-primary: #d7d7f0;
-  --text-secondary: #8a8aae;
-  --text-muted: #4a4a6a;
-
-  /* ---- 边框 ---- */
-  --border-color: #2a2a45;
-  --border-bright: #3a3a60;
 
   /* ---- 圆角 ---- */
   --radius-sm: 2px;
@@ -42,7 +26,7 @@
   --space-lg: 24px;
   --space-xl: 40px;
 
-  /* ---- 发光强度 ---- */
+  /* ---- 发光档位(单层,浅色用) ---- */
   --glow-sm: 0 0 6px;
   --glow-md: 0 0 12px;
   --glow-lg: 0 0 24px;
@@ -59,13 +43,150 @@
   --font-size-md: 16px;
   --font-size-lg: 20px;
 
+  /* ---- 霓虹色半透明衍生(4 档),用 color-mix 从基色派生
+         基色随主题切换,衍生自动跟随,组件引用这些变量即可 ---- */
+  /* weak ≈ 0.06 / fill ≈ 0.12 / strong ≈ 0.22 / half ≈ 0.45 */
+  --cyan-fill-weak:   color-mix(in srgb, var(--neon-cyan) 6%,  transparent);
+  --cyan-fill:        color-mix(in srgb, var(--neon-cyan) 12%, transparent);
+  --cyan-fill-strong: color-mix(in srgb, var(--neon-cyan) 22%, transparent);
+  --cyan-half:        color-mix(in srgb, var(--neon-cyan) 45%, transparent);
+
+  --magenta-fill-weak:   color-mix(in srgb, var(--neon-magenta) 6%,  transparent);
+  --magenta-fill:        color-mix(in srgb, var(--neon-magenta) 12%, transparent);
+  --magenta-fill-strong: color-mix(in srgb, var(--neon-magenta) 22%, transparent);
+  --magenta-half:        color-mix(in srgb, var(--neon-magenta) 45%, transparent);
+
+  --green-fill-weak:   color-mix(in srgb, var(--neon-green) 6%,  transparent);
+  --green-fill:        color-mix(in srgb, var(--neon-green) 12%, transparent);
+  --green-fill-strong: color-mix(in srgb, var(--neon-green) 22%, transparent);
+  --green-half:        color-mix(in srgb, var(--neon-green) 45%, transparent);
+
+  --yellow-fill-weak:   color-mix(in srgb, var(--neon-yellow) 6%,  transparent);
+  --yellow-fill:        color-mix(in srgb, var(--neon-yellow) 12%, transparent);
+  --yellow-fill-strong: color-mix(in srgb, var(--neon-yellow) 22%, transparent);
+  --yellow-half:        color-mix(in srgb, var(--neon-yellow) 45%, transparent);
+
+  --purple-fill-weak:   color-mix(in srgb, var(--neon-purple) 6%,  transparent);
+  --purple-fill:        color-mix(in srgb, var(--neon-purple) 12%, transparent);
+  --purple-fill-strong: color-mix(in srgb, var(--neon-purple) 22%, transparent);
+  --purple-half:        color-mix(in srgb, var(--neon-purple) 45%, transparent);
+
+  --red-fill-weak:   color-mix(in srgb, var(--neon-red) 6%,  transparent);
+  --red-fill:        color-mix(in srgb, var(--neon-red) 12%, transparent);
+  --red-fill-strong: color-mix(in srgb, var(--neon-red) 22%, transparent);
+  --red-half:        color-mix(in srgb, var(--neon-red) 45%, transparent);
+}
+
+/* ---- 2. 深色主题(默认) ---- */
+:root, :root[data-theme="dark"] {
+  /* ---- 背景色 ---- */
+  --bg-base: #07070d;
+  --bg-panel: #0f0f1a;
+  --bg-elevated: #16162a;
+  --bg-input: #0a0a14;
+
+  /* ---- 霓虹基色 ---- */
+  --neon-cyan: #00f0ff;
+  --neon-magenta: #ff2e97;
+  --neon-yellow: #fff700;
+  --neon-green: #00ff9f;
+  --neon-purple: #b026ff;
+  --neon-red: #ff003c;
+
+  /* ---- 文字色 ---- */
+  --text-primary: #d7d7f0;
+  --text-secondary: #8a8aae;
+  --text-muted: #4a4a6a;
+
+  /* ---- 边框 ---- */
+  --border-color: #2a2a45;
+  --border-bright: #3a3a60;
+
+  /* ---- 中性叠层(白半透明,深色底用) ---- */
+  --overlay-hover: rgba(255, 255, 255, 0.04);
+  --overlay-active: rgba(255, 255, 255, 0.08);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-overlay: rgba(255, 255, 255, 0.1);
+  --mask-bg: rgba(15, 15, 26, 0.7);
+  --scanline-color: rgba(0, 0, 0, 0.15);
+  --scanline-opacity: 0.4;
+  /* 投影:深色底用黑半透明 */
+  --shadow-drop: rgba(0, 0, 0, 0.4);
+  --shadow-drop-strong: rgba(0, 0, 0, 0.7);
+  /* 滚动条/凹槽底色 */
+  --track-bg: rgba(0, 0, 0, 0.35);
+
   /* ---- 多层霓虹发光(外发光复合,对齐参考) ---- */
   --glow-cyan: 0 0 7px #00f0ff, 0 0 14px rgba(0, 240, 255, 0.4), 0 0 28px rgba(0, 240, 255, 0.2);
   --glow-magenta: 0 0 7px #ff2e97, 0 0 14px rgba(255, 46, 151, 0.4), 0 0 28px rgba(255, 46, 151, 0.2);
   --glow-red: 0 0 7px #ff003c, 0 0 14px rgba(255, 0, 60, 0.4), 0 0 28px rgba(255, 0, 60, 0.2);
   --glow-green: 0 0 7px #00ff9f, 0 0 14px rgba(0, 255, 159, 0.4), 0 0 28px rgba(0, 255, 159, 0.2);
+  --glow-yellow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4), 0 0 28px rgba(255, 247, 0, 0.2);
+  --glow-purple: 0 0 7px #b026ff, 0 0 14px rgba(176, 38, 255, 0.4), 0 0 28px rgba(176, 38, 255, 0.2);
+
+  /* ---- 背景网格/光晕(深色) ---- */
+  --bg-grid-line: rgba(0, 240, 255, 0.04);
+  --bg-glow-a: rgba(176, 38, 255, 0.16);
+  --bg-glow-b: rgba(0, 240, 255, 0.13);
 
   /* ---- 别名(对齐参考命名) ---- */
+  --text-dim: var(--text-muted);
+  --bg-deep: var(--bg-base);
+}
+
+/* ---- 3. 浅色主题:白底 + 加深降饱和霓虹,发光弱化为单层 ---- */
+:root[data-theme="light"] {
+  /* ---- 背景色:冷白底 ---- */
+  --bg-base: #f4f6fb;
+  --bg-panel: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-input: #eef1f7;
+
+  /* ---- 霓虹基色:加深降饱和以适配白底(黄色改琥珀,白底可见) ---- */
+  --neon-cyan: #0094a8;
+  --neon-magenta: #d61f7c;
+  --neon-yellow: #b07e00;
+  --neon-green: #00a86b;
+  --neon-purple: #7a1fb8;
+  --neon-red: #d4002e;
+
+  /* ---- 文字色 ---- */
+  --text-primary: #1a1a2e;
+  --text-secondary: #555a6e;
+  --text-muted: #8a8fa0;
+
+  /* ---- 边框 ---- */
+  --border-color: #d6dce8;
+  --border-bright: #b8c2d4;
+
+  /* ---- 中性叠层(反转为黑半透明,白底用) ---- */
+  --overlay-hover: rgba(0, 0, 0, 0.04);
+  --overlay-active: rgba(0, 0, 0, 0.07);
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --border-overlay: rgba(0, 0, 0, 0.1);
+  --mask-bg: rgba(244, 246, 251, 0.72);
+  --scanline-color: rgba(0, 0, 0, 0.06);
+  --scanline-opacity: 0.5;
+  /* 投影:浅色底用深灰半透明,更柔和 */
+  --shadow-drop: rgba(20, 30, 60, 0.12);
+  --shadow-drop-strong: rgba(20, 30, 60, 0.2);
+  /* 滚动条/凹槽底色 */
+  --track-bg: rgba(0, 0, 0, 0.08);
+
+  /* ---- 发光弱化为单层细发光(白底多层会糊) ---- */
+  --glow-cyan: 0 0 4px rgba(0, 148, 168, 0.35);
+  --glow-magenta: 0 0 4px rgba(214, 31, 124, 0.35);
+  --glow-red: 0 0 4px rgba(212, 0, 46, 0.35);
+  --glow-green: 0 0 4px rgba(0, 168, 107, 0.35);
+  --glow-yellow: 0 0 4px rgba(176, 126, 0, 0.35);
+  --glow-purple: 0 0 4px rgba(122, 31, 184, 0.35);
+
+  /* ---- 背景网格/光晕(浅色:深色网格线 + 低透光晕) ---- */
+  --bg-grid-line: rgba(0, 0, 0, 0.04);
+  --bg-glow-a: rgba(122, 31, 184, 0.07);
+  --bg-glow-b: rgba(0, 148, 168, 0.06);
+
+  /* ---- 别名跟随 ---- */
   --text-dim: var(--text-muted);
   --bg-deep: var(--bg-base);
 }
@@ -89,19 +210,21 @@ body {
   font-family: var(--font-mono);
   background-color: var(--bg-base);
   color: var(--text-primary);
-  /* 网格底纹 + 双色径向光晕,营造赛博空间感 */
+  /* 主题切换:平滑过渡背景与文字色,避免瞬变 */
+  transition: background-color 0.3s ease, color 0.3s ease;
+  /* 网格底纹 + 双色径向光晕,营造赛博空间感(颜色随主题切换) */
   background-image:
-    linear-gradient(rgba(0, 240, 255, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 240, 255, 0.04) 1px, transparent 1px),
-    radial-gradient(circle at 18% 18%, rgba(176, 38, 255, 0.16), transparent 45%),
-    radial-gradient(circle at 82% 72%, rgba(0, 240, 255, 0.13), transparent 45%);
+    linear-gradient(var(--bg-grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--bg-grid-line) 1px, transparent 1px),
+    radial-gradient(circle at 18% 18%, var(--bg-glow-a), transparent 45%),
+    radial-gradient(circle at 82% 72%, var(--bg-glow-b), transparent 45%);
   background-size: 40px 40px, 40px 40px, 100% 100%, 100% 100%;
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   line-height: 1.6;
 }
 
-/* 全屏扫描线叠加层:CRT 显示器质感 */
+/* 全屏扫描线叠加层:CRT 显示器质感(浅色主题下颜色与透明度自动降低) */
 body::before {
   content: '';
   position: fixed;
@@ -112,10 +235,10 @@ body::before {
     to bottom,
     transparent 0,
     transparent 2px,
-    rgba(0, 0, 0, 0.15) 3px,
+    var(--scanline-color) 3px,
     transparent 4px
   );
-  opacity: 0.4;
+  opacity: var(--scanline-opacity);
 }
 
 #app {
@@ -252,7 +375,7 @@ body::before {
   align-items: center;
   justify-content: center;
   gap: var(--space-sm);
-  background: rgba(15, 15, 26, 0.7);
+  background: var(--mask-bg);
   backdrop-filter: blur(2px);
   border-radius: inherit;
 }

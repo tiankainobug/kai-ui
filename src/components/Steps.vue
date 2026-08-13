@@ -72,10 +72,10 @@ const is_last = (index: number) => index === props.steps.length - 1
 }
 
 /* 颜色变量 */
-.kp-steps--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: rgba(0, 240, 255, 0.12); }
-.kp-steps--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: rgba(255, 46, 151, 0.12); }
-.kp-steps--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: rgba(0, 255, 159, 0.12); }
-.kp-steps--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); --kp-c-fill: rgba(255, 247, 0, 0.12); }
+.kp-steps--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: var(--cyan-fill); }
+.kp-steps--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: var(--magenta-fill); }
+.kp-steps--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: var(--green-fill); }
+.kp-steps--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); --kp-c-fill: var(--yellow-fill); }
 
 /* ========== 横向 ========== */
 .kp-steps--horizontal {
@@ -177,7 +177,7 @@ const is_last = (index: number) => index === props.steps.length - 1
 .kp-steps__item.is-error .kp-steps__node {
   border-color: var(--neon-red);
   color: var(--neon-red);
-  background: rgba(255, 0, 60, 0.12);
+  background: var(--red-fill);
   box-shadow: var(--glow-red);
 }
 

@@ -54,7 +54,7 @@ withDefaults(defineProps<Props>(), {
 .kp-breadcrumb--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-breadcrumb--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-breadcrumb--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-breadcrumb--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-breadcrumb--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 
 /* 每项 */
 .kp-breadcrumb__item {

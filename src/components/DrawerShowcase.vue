@@ -117,13 +117,13 @@ const drawer_events: Record<string, string>[] = [
   cursor: pointer;
   transition: all var(--transition-fast);
 }
-.kp-drawer-btn:hover { background: rgba(0, 240, 255, 0.12); box-shadow: 0 0 8px rgba(0, 240, 255, 0.4); }
+.kp-drawer-btn:hover { background: var(--cyan-fill); box-shadow: 0 0 8px var(--cyan-half); }
 .kp-drawer-btn--green { border-color: var(--neon-green); color: var(--neon-green); }
-.kp-drawer-btn--green:hover { background: rgba(0, 255, 159, 0.12); box-shadow: 0 0 8px rgba(0, 255, 159, 0.4); }
+.kp-drawer-btn--green:hover { background: var(--green-fill); box-shadow: 0 0 8px var(--green-half); }
 .kp-drawer-btn--magenta { border-color: var(--neon-magenta); color: var(--neon-magenta); }
-.kp-drawer-btn--magenta:hover { background: rgba(255, 46, 151, 0.12); box-shadow: 0 0 8px rgba(255, 46, 151, 0.4); }
+.kp-drawer-btn--magenta:hover { background: var(--magenta-fill); box-shadow: 0 0 8px var(--magenta-half); }
 .kp-drawer-btn--yellow { border-color: var(--neon-yellow); color: var(--neon-yellow); }
-.kp-drawer-btn--yellow:hover { background: rgba(255, 247, 0, 0.12); box-shadow: 0 0 8px rgba(255, 247, 0, 0.4); }
+.kp-drawer-btn--yellow:hover { background: var(--yellow-fill); box-shadow: 0 0 8px var(--yellow-half); }
 
 .kp-drawer-content {
   display: flex;

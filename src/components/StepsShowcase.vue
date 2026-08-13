@@ -121,7 +121,7 @@ const steps_events: Record<string, string>[] = [
   cursor: pointer;
   transition: all var(--transition-fast);
 }
-.kp-steps-btn:hover:not(:disabled) { background: rgba(0, 240, 255, 0.12); box-shadow: 0 0 8px rgba(0, 240, 255, 0.4); }
+.kp-steps-btn:hover:not(:disabled) { background: var(--cyan-fill); box-shadow: 0 0 8px var(--cyan-half); }
 .kp-steps-btn:disabled { opacity: 0.3; cursor: not-allowed; }
 
 .preview__echo {

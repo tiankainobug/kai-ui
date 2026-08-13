@@ -318,7 +318,7 @@ watch(() => props.always_visible, (v) => {
 /* ---- track 凹槽 ---- */
 .kp-scrollbar__track {
   position: absolute;
-  background: rgba(0, 0, 0, 0.35);
+  background: var(--track-bg);
   opacity: 0;
   transition: opacity var(--transition-slow);
   z-index: 2;
@@ -395,7 +395,7 @@ watch(() => props.always_visible, (v) => {
 }
 .kp-scrollbar--yellow .kp-scrollbar__thumb:hover,
 .kp-scrollbar--yellow .kp-scrollbar__thumb:active {
-  box-shadow: 0 0 7px var(--neon-yellow), 0 0 14px rgba(255, 247, 0, 0.4);
+  box-shadow: 0 0 7px var(--neon-yellow), 0 0 14px var(--yellow-half);
 }
 
 .kp-scrollbar--purple .kp-scrollbar__thumb {
@@ -404,6 +404,6 @@ watch(() => props.always_visible, (v) => {
 }
 .kp-scrollbar--purple .kp-scrollbar__thumb:hover,
 .kp-scrollbar--purple .kp-scrollbar__thumb:active {
-  box-shadow: 0 0 7px var(--neon-purple), 0 0 14px rgba(176, 38, 255, 0.4);
+  box-shadow: 0 0 7px var(--neon-purple), 0 0 14px var(--purple-half);
 }
 </style>

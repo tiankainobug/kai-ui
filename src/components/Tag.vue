@@ -82,12 +82,12 @@ const handle_close = (e: MouseEvent) => {
 }
 
 /* 颜色变量 */
-.kp-tag--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: rgba(0, 240, 255, 0.12); }
-.kp-tag--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: rgba(255, 46, 151, 0.12); }
-.kp-tag--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: rgba(0, 255, 159, 0.12); }
-.kp-tag--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4), 0 0 28px rgba(255, 247, 0, 0.2); --kp-c-fill: rgba(255, 247, 0, 0.12); }
-.kp-tag--purple  { --kp-c: var(--neon-purple);  --kp-c-glow: 0 0 7px #b026ff, 0 0 14px rgba(176, 38, 255, 0.4), 0 0 28px rgba(176, 38, 255, 0.2); --kp-c-fill: rgba(176, 38, 255, 0.12); }
-.kp-tag--red     { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red);     --kp-c-fill: rgba(255, 0, 60, 0.12); }
+.kp-tag--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: var(--cyan-fill); }
+.kp-tag--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: var(--magenta-fill); }
+.kp-tag--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: var(--green-fill); }
+.kp-tag--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow);  --kp-c-fill: var(--yellow-fill); }
+.kp-tag--purple  { --kp-c: var(--neon-purple);  --kp-c-glow: var(--glow-purple);  --kp-c-fill: var(--purple-fill); }
+.kp-tag--red     { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red);     --kp-c-fill: var(--red-fill); }
 
 /* 尺寸 */
 .kp-tag--sm { font-size: 11px; height: 20px; }
@@ -149,7 +149,7 @@ const handle_close = (e: MouseEvent) => {
 }
 .kp-tag__close:hover {
   opacity: 1;
-  background: rgba(255, 0, 60, 0.25);
+  background: var(--red-fill-strong);
 }
 
 /* 禁用 */

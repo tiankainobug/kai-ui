@@ -63,14 +63,14 @@ withDefaults(defineProps<Props>(), {
 .kp-loading--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-loading--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-loading--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-loading--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-loading--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 
 /* 全屏:固定覆盖视口 */
 .kp-loading--fullscreen {
   position: fixed;
   inset: 0;
   z-index: 2000;
-  background: rgba(7, 7, 13, 0.7);
+  background: var(--mask-bg);
   backdrop-filter: blur(3px);
 }
 /* 局部:绝对覆盖父容器 */
@@ -78,7 +78,7 @@ withDefaults(defineProps<Props>(), {
   position: absolute;
   inset: 0;
   z-index: 10;
-  background: rgba(15, 15, 26, 0.65);
+  background: var(--mask-bg);
   border-radius: inherit;
 }
 

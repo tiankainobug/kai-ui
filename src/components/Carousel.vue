@@ -105,7 +105,7 @@ const on_leave = start
 .kp-carousel--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-carousel--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-carousel--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-carousel--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-carousel--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 
 /* 轨道:横向排列所有幻灯片,整体平移切换 */
 .kp-carousel__track {
@@ -127,7 +127,7 @@ const on_leave = start
   justify-content: center;
   border: 1px solid var(--kp-c);
   border-radius: 50%;
-  background: rgba(7, 7, 13, 0.6);
+  background: var(--mask-bg);
   color: var(--kp-c);
   font-size: 20px;
   cursor: pointer;

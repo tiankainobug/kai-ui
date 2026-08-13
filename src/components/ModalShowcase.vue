@@ -123,11 +123,11 @@ const modal_events: Record<string, string>[] = [
   cursor: pointer;
   transition: all var(--transition-fast);
 }
-.kp-modal-trigger:hover { background: rgba(0, 240, 255, 0.12); box-shadow: 0 0 8px rgba(0, 240, 255, 0.4); }
+.kp-modal-trigger:hover { background: var(--cyan-fill); box-shadow: 0 0 8px var(--cyan-half); }
 .kp-modal-trigger--green { border-color: var(--neon-green); color: var(--neon-green); }
-.kp-modal-trigger--green:hover { background: rgba(0, 255, 159, 0.12); box-shadow: 0 0 8px rgba(0, 255, 159, 0.4); }
+.kp-modal-trigger--green:hover { background: var(--green-fill); box-shadow: 0 0 8px var(--green-half); }
 .kp-modal-trigger--magenta { border-color: var(--neon-magenta); color: var(--neon-magenta); }
-.kp-modal-trigger--magenta:hover { background: rgba(255, 46, 151, 0.12); box-shadow: 0 0 8px rgba(255, 46, 151, 0.4); }
+.kp-modal-trigger--magenta:hover { background: var(--magenta-fill); box-shadow: 0 0 8px var(--magenta-half); }
 
 .kp-modal-report {
   display: flex;

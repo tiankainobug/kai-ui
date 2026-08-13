@@ -57,14 +57,14 @@ const icons: Record<NotificationType, string> = {
   background: var(--bg-elevated);
   backdrop-filter: blur(6px);
   font-family: var(--font-mono);
-  box-shadow: var(--kp-c-glow), 0 6px 20px rgba(0, 0, 0, 0.5);
+  box-shadow: var(--kp-c-glow), 0 6px 20px var(--mask-bg);
   pointer-events: auto;
 }
 
 /* 类型配色 */
 .kp-notification--info    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-notification--success { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-notification--warning { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-notification--warning { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 .kp-notification--error   { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red); }
 
 /* 图标 */

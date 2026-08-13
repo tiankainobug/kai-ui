@@ -101,7 +101,7 @@ const on_click = (index: number) => {
 .kp-rate--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-rate--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-rate--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-rate--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-rate--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 
 /* 尺寸 */
 .kp-rate--sm .kp-rate__icon { font-size: 16px; }

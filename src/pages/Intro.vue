@@ -14,12 +14,12 @@ const features = [
 ]
 
 const palette = [
-  { name: 'neon-cyan', hex: '#00f0ff' },
-  { name: 'neon-magenta', hex: '#ff2e97' },
-  { name: 'neon-green', hex: '#00ff9f' },
-  { name: 'neon-yellow', hex: '#fff700' },
-  { name: 'neon-purple', hex: '#b026ff' },
-  { name: 'neon-red', hex: '#ff003c' }
+  { name: 'neon-cyan', hex: 'var(--neon-cyan)' },
+  { name: 'neon-magenta', hex: 'var(--neon-magenta)' },
+  { name: 'neon-green', hex: 'var(--neon-green)' },
+  { name: 'neon-yellow', hex: 'var(--neon-yellow)' },
+  { name: 'neon-purple', hex: 'var(--neon-purple)' },
+  { name: 'neon-red', hex: 'var(--neon-red)' }
 ]
 
 const install_code = `# 安装依赖并启动开发服务器
@@ -115,7 +115,7 @@ const usage_code = `<template>
   line-height: 1;
   color: var(--text-primary);
   margin-bottom: var(--space-md);
-  text-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+  text-shadow: 0 0 20px var(--cyan-half);
 }
 .intro__title span {
   color: var(--neon-magenta);
@@ -161,7 +161,7 @@ const usage_code = `<template>
   width: 40px;
   height: 40px;
   margin-bottom: var(--space-md);
-  background: rgba(0, 240, 255, 0.1);
+  background: var(--cyan-fill);
   border: 1px solid var(--neon-cyan);
   color: var(--neon-cyan);
   font-size: 18px;

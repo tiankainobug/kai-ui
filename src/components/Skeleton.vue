@@ -82,10 +82,10 @@ const width_val = computed(() => {
 }
 
 /* 颜色变量:基础色 + 流光高亮色 */
-.kp-skeleton--cyan    { --kp-c: rgba(0, 240, 255, 0.18); --kp-c-hi: rgba(0, 240, 255, 0.45); }
-.kp-skeleton--magenta { --kp-c: rgba(255, 46, 151, 0.18); --kp-c-hi: rgba(255, 46, 151, 0.45); }
-.kp-skeleton--green   { --kp-c: rgba(0, 255, 159, 0.18); --kp-c-hi: rgba(0, 255, 159, 0.45); }
-.kp-skeleton--yellow  { --kp-c: rgba(255, 247, 0, 0.18); --kp-c-hi: rgba(255, 247, 0, 0.45); }
+.kp-skeleton--cyan    { --kp-c: var(--cyan-fill-strong); --kp-c-hi: var(--cyan-half); }
+.kp-skeleton--magenta { --kp-c: var(--magenta-fill-strong); --kp-c-hi: var(--magenta-half); }
+.kp-skeleton--green   { --kp-c: var(--green-fill-strong); --kp-c-hi: var(--green-half); }
+.kp-skeleton--yellow  { --kp-c: var(--yellow-fill-strong); --kp-c-hi: var(--yellow-half); }
 
 /* 占位块本体 */
 .kp-skeleton__item {

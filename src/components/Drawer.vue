@@ -107,7 +107,7 @@ const size_val = () => {
   position: fixed;
   inset: 0;
   z-index: 1000;
-  background: rgba(7, 7, 13, 0.75);
+  background: var(--mask-bg);
   backdrop-filter: blur(4px);
 }
 
@@ -115,7 +115,7 @@ const size_val = () => {
 .kp-drawer--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-drawer--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-drawer--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-drawer--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-drawer--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 
 /* 面板主体 */
 .kp-drawer__panel {
@@ -124,7 +124,7 @@ const size_val = () => {
   flex-direction: column;
   background: var(--bg-panel);
   border: 1px solid var(--kp-c);
-  box-shadow: var(--kp-c-glow), 0 16px 48px rgba(0, 0, 0, 0.7);
+  box-shadow: var(--kp-c-glow), 0 16px 48px var(--shadow-drop-strong);
   overflow: hidden;
 }
 /* 顶部扫描线装饰 */

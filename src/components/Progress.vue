@@ -34,6 +34,10 @@ const active_color = computed(() => {
 
 // 环形参数:半径随尺寸变化,周长 = 2πr
 const circle_r = computed(() => (props.size === 'sm' ? 26 : props.size === 'md' ? 32 : 40))
+const stroke_width = 4
+// viewBox 边长:直径 + 描边 + 每边 4px 余量(容纳圆角描边外凸与发光扩散)
+const view_size = computed(() => circle_r.value * 2 + stroke_width + 8)
+const center = computed(() => view_size.value / 2)
 const circumference = computed(() => 2 * Math.PI * circle_r.value)
 // dashoffset 随百分比递减
 const dash_offset = computed(() => circumference.value * (1 - pct.value / 100))
@@ -66,22 +70,22 @@ const dash_offset = computed(() => circumference.value * (1 - pct.value / 100))
     class="kp-progress kp-progress--circle"
     :class="[`kp-progress--${active_color}`, `kp-progress--${size}`]"
   >
-    <svg :width="circle_r * 2 + 8" :height="circle_r * 2 + 8" viewBox="0 0 58 58">
+    <svg :width="view_size" :height="view_size" :viewBox="`0 0 ${view_size} ${view_size}`">
       <!-- 背景轨道圆 -->
       <circle
         class="kp-progress__ring-track"
-        cx="29" cy="29" :r="circle_r"
-        fill="none" stroke-width="4"
+        :cx="center" :cy="center" :r="circle_r"
+        fill="none" :stroke-width="stroke_width"
       />
       <!-- 进度圆:旋转 -90° 使起点位于顶部 -->
       <circle
         class="kp-progress__ring-fill"
-        cx="29" cy="29" :r="circle_r"
-        fill="none" stroke-width="4"
+        :cx="center" :cy="center" :r="circle_r"
+        fill="none" :stroke-width="stroke_width"
         stroke-linecap="round"
         :stroke-dasharray="circumference"
         :stroke-dashoffset="dash_offset"
-        transform="rotate(-90 29 29)"
+        :transform="`rotate(-90 ${center} ${center})`"
       />
     </svg>
     <!-- 中心百分比 -->
@@ -98,7 +102,7 @@ const dash_offset = computed(() => circumference.value * (1 - pct.value / 100))
 .kp-progress--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-progress--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-progress--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-progress--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4), 0 0 28px rgba(255, 247, 0, 0.2); }
+.kp-progress--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 .kp-progress--red     { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red); }
 
 /* ========== 线形 ========== */
@@ -136,8 +140,8 @@ const dash_offset = computed(() => circumference.value * (1 - pct.value / 100))
   border-radius: 999px;
   background-image: repeating-linear-gradient(
     -45deg,
-    rgba(255, 255, 255, 0.25) 0,
-    rgba(255, 255, 255, 0.25) 6px,
+    var(--cyan-half) 0,
+    var(--cyan-half) 6px,
     transparent 6px,
     transparent 12px
   );

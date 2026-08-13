@@ -88,7 +88,7 @@ onUnmounted(() => document.removeEventListener('mousedown', handle_doc_click))
   font-size: 12px;
   letter-spacing: 0.5px;
   white-space: nowrap;
-  box-shadow: var(--kp-c-glow), 0 4px 16px rgba(0, 0, 0, 0.5);
+  box-shadow: var(--kp-c-glow), 0 4px 16px var(--mask-bg);
   pointer-events: none;
 }
 
@@ -96,7 +96,7 @@ onUnmounted(() => document.removeEventListener('mousedown', handle_doc_click))
 .kp-tooltip__pop--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-tooltip__pop--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-tooltip__pop--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-tooltip__pop--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-tooltip__pop--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 
 /* 方向定位:气泡偏离触发器 8px */
 .kp-tooltip__pop--top {

@@ -70,7 +70,7 @@ const padding_val = () => (typeof props.padding === 'number' ? props.padding + '
 .kp-card--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-card--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-card--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-card--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-card--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 
 /* 边框 */
 .kp-card.is-bordered {
@@ -80,7 +80,7 @@ const padding_val = () => (typeof props.padding === 'number' ? props.padding + '
 /* 发光阴影 */
 .kp-card.is-shadow {
   border-color: var(--kp-c);
-  box-shadow: var(--kp-c-glow), 0 8px 24px rgba(0, 0, 0, 0.4);
+  box-shadow: var(--kp-c-glow), 0 8px 24px var(--shadow-drop);
 }
 
 /* 悬浮效果 */
@@ -90,7 +90,7 @@ const padding_val = () => (typeof props.padding === 'number' ? props.padding + '
 .kp-card.is-hoverable:hover {
   transform: translateY(-4px);
   border-color: var(--kp-c);
-  box-shadow: var(--kp-c-glow), 0 12px 32px rgba(0, 0, 0, 0.5);
+  box-shadow: var(--kp-c-glow), 0 12px 32px var(--mask-bg);
 }
 
 /* 四角准星 */

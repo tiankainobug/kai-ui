@@ -128,7 +128,7 @@ watch(
   overscroll-behavior: none; /* 菜单滚到顶/底立即停止,不回弹、也不带动外层滚动 */
   /* 赛博朋克风格自定义滚动条 */
   scrollbar-width: thin;
-  scrollbar-color: rgba(0, 240, 255, 0.3) transparent;
+  scrollbar-color: var(--cyan-fill-strong) transparent;
 }
 .preview-menu__list::-webkit-scrollbar {
   width: 6px;
@@ -137,11 +137,11 @@ watch(
   background: transparent;
 }
 .preview-menu__list::-webkit-scrollbar-thumb {
-  background: rgba(0, 240, 255, 0.3);
+  background: var(--cyan-fill-strong);
   border-radius: 3px;
 }
 .preview-menu__list::-webkit-scrollbar-thumb:hover {
-  background: rgba(0, 240, 255, 0.5);
+  background: var(--cyan-half);
 }
 
 .preview-menu__item {
@@ -177,12 +177,12 @@ watch(
 
 .preview-menu__item:hover {
   color: var(--text-primary);
-  background: rgba(0, 240, 255, 0.05);
+  background: var(--cyan-fill-weak);
 }
 
 .preview-menu__item.router-link-active {
   color: var(--neon-cyan);
-  background: rgba(0, 240, 255, 0.08);
+  background: var(--cyan-fill-weak);
   text-shadow: 0 0 6px var(--neon-cyan);
 }
 .preview-menu__item.router-link-active::before {

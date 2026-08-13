@@ -584,7 +584,7 @@ onBeforeUnmount(() => {
   align-items: center;
   width: 100%;
   background: var(--bg-input);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--overlay-active);
   border-radius: var(--radius-sm);
   cursor: pointer;
   transition: border-color var(--transition-normal), box-shadow var(--transition-normal);
@@ -594,7 +594,7 @@ onBeforeUnmount(() => {
 .kp-datetime:focus-within,
 .kp-datetime-wrap.is-open .kp-datetime {
   border-color: var(--neon-cyan);
-  box-shadow: 0 0 7px rgba(0, 240, 255, 0.22), inset 0 0 7px rgba(0, 240, 255, 0.05);
+  box-shadow: 0 0 7px var(--cyan-fill-strong), inset 0 0 7px var(--cyan-fill-weak);
 }
 
 .kp-datetime__input {
@@ -667,13 +667,13 @@ onBeforeUnmount(() => {
   padding: 14px;
   overflow: hidden;
   background:
-    linear-gradient(rgba(0, 240, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 240, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(var(--cyan-fill-weak) 1px, transparent 1px),
+    linear-gradient(90deg, var(--cyan-fill-weak) 1px, transparent 1px),
     var(--bg-elevated);
   background-size: 16px 16px;
   border: 1px solid var(--border-bright);
   border-radius: var(--radius-md);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55), 0 0 18px rgba(0, 240, 255, 0.14);
+  box-shadow: 0 14px 36px var(--shadow-drop-strong), 0 0 18px var(--cyan-fill);
   transform: translateX(var(--kp-panel-shift, 0));
 }
 
@@ -717,8 +717,8 @@ onBeforeUnmount(() => {
 .kp-datetime__nav:hover,
 .kp-datetime__nav:focus-visible {
   color: var(--neon-cyan);
-  border-color: rgba(0, 240, 255, 0.4);
-  background: rgba(0, 240, 255, 0.08);
+  border-color: var(--cyan-half);
+  background: var(--cyan-fill-weak);
   outline: 0;
 }
 
@@ -757,8 +757,8 @@ onBeforeUnmount(() => {
 .kp-datetime__day:hover:not(:disabled),
 .kp-datetime__day:focus-visible {
   color: var(--neon-cyan);
-  border-color: rgba(0, 240, 255, 0.55);
-  background: rgba(0, 240, 255, 0.08);
+  border-color: var(--cyan-half);
+  background: var(--cyan-fill-weak);
   outline: 0;
 }
 
@@ -766,15 +766,15 @@ onBeforeUnmount(() => {
 
 .kp-datetime__day.is-today:not(.is-selected) {
   color: var(--neon-green);
-  border-color: rgba(0, 255, 159, 0.6);
-  box-shadow: inset 0 0 8px rgba(0, 255, 159, 0.08);
+  border-color: var(--green-half);
+  box-shadow: inset 0 0 8px var(--green-fill-weak);
 }
 
 .kp-datetime__day.is-selected {
   color: var(--bg-base);
   background: var(--neon-cyan);
   border-color: var(--neon-cyan);
-  box-shadow: 0 0 8px rgba(0, 240, 255, 0.65);
+  box-shadow: 0 0 8px var(--cyan-half);
   font-weight: 700;
 }
 
@@ -814,14 +814,14 @@ onBeforeUnmount(() => {
   font-family: var(--font-mono);
   font-size: 16px;
   font-weight: 600;
-  text-shadow: 0 0 6px rgba(0, 240, 255, 0.4);
+  text-shadow: 0 0 6px var(--cyan-half);
   outline: 0;
   transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .kp-datetime__num:focus {
   border-color: var(--neon-cyan);
-  box-shadow: 0 0 8px rgba(0, 240, 255, 0.3), inset 0 0 6px rgba(0, 240, 255, 0.06);
+  box-shadow: 0 0 8px var(--cyan-fill-strong), inset 0 0 6px var(--cyan-fill-weak);
 }
 
 .kp-datetime__spin {
@@ -874,16 +874,16 @@ onBeforeUnmount(() => {
   color: var(--neon-red);
   font-size: 10px;
   letter-spacing: 0;
-  text-shadow: 0 0 6px rgba(255, 0, 60, 0.5);
+  text-shadow: 0 0 6px var(--red-half);
 }
 
 .kp-datetime__now {
   min-width: 52px;
   height: 28px;
   padding: 0 10px;
-  border: 1px solid rgba(0, 255, 159, 0.45);
+  border: 1px solid var(--green-half);
   border-radius: var(--radius-sm);
-  background: rgba(0, 255, 159, 0.06);
+  background: var(--green-fill-weak);
   color: var(--neon-green);
   font-family: var(--font-mono);
   font-size: 11px;
@@ -893,8 +893,8 @@ onBeforeUnmount(() => {
 
 .kp-datetime__now:hover:not(:disabled),
 .kp-datetime__now:focus-visible {
-  background: rgba(0, 255, 159, 0.12);
-  box-shadow: 0 0 8px rgba(0, 255, 159, 0.3);
+  background: var(--green-fill);
+  box-shadow: 0 0 8px var(--green-fill-strong);
   outline: 0;
 }
 
@@ -906,7 +906,7 @@ onBeforeUnmount(() => {
   padding: 0 14px;
   border: 1px solid var(--neon-cyan);
   border-radius: var(--radius-sm);
-  background: rgba(0, 240, 255, 0.12);
+  background: var(--cyan-fill);
   color: var(--neon-cyan);
   font-family: var(--font-mono);
   font-size: 11px;
@@ -918,8 +918,8 @@ onBeforeUnmount(() => {
 
 .kp-datetime__confirm:hover:not(:disabled),
 .kp-datetime__confirm:focus-visible {
-  background: rgba(0, 240, 255, 0.22);
-  box-shadow: 0 0 10px rgba(0, 240, 255, 0.45);
+  background: var(--cyan-fill-strong);
+  box-shadow: 0 0 10px var(--cyan-half);
   outline: 0;
 }
 
@@ -927,7 +927,7 @@ onBeforeUnmount(() => {
 
 .kp-datetime-wrap.is-error .kp-datetime {
   border-color: var(--neon-red);
-  box-shadow: 0 0 6px rgba(255, 0, 60, 0.2), inset 0 0 6px rgba(255, 0, 60, 0.05);
+  box-shadow: 0 0 6px var(--red-fill-strong), inset 0 0 6px var(--red-fill-weak);
 }
 
 .kp-datetime-wrap.is-error .kp-datetime__bar {
@@ -938,7 +938,7 @@ onBeforeUnmount(() => {
 .kp-datetime__error {
   color: var(--neon-red);
   font-size: var(--font-size-xs);
-  text-shadow: 0 0 6px rgba(255, 0, 60, 0.5);
+  text-shadow: 0 0 6px var(--red-half);
 }
 
 .kp-datetime-wrap.is-disabled { opacity: 0.4; pointer-events: none; }

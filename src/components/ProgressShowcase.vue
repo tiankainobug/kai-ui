@@ -140,8 +140,8 @@ const progress_events: Record<string, string>[] = [
   transition: all var(--transition-fast);
 }
 .kp-progress-btn:hover {
-  background: rgba(0, 240, 255, 0.12);
-  box-shadow: 0 0 8px rgba(0, 240, 255, 0.4);
+  background: var(--cyan-fill);
+  box-shadow: 0 0 8px var(--cyan-half);
 }
 
 .preview__echo {

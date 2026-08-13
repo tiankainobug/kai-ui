@@ -130,7 +130,7 @@ const width_val = () => (typeof props.width === 'number' ? props.width + 'px' : 
   align-items: center;
   justify-content: center;
   padding: var(--space-lg);
-  background: rgba(7, 7, 13, 0.75);
+  background: var(--mask-bg);
   backdrop-filter: blur(4px);
 }
 
@@ -138,7 +138,7 @@ const width_val = () => (typeof props.width === 'number' ? props.width + 'px' : 
 .kp-modal--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-modal--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-modal--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-modal--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-modal--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 
 /* 弹窗主体 */
 .kp-modal__dialog {
@@ -150,7 +150,7 @@ const width_val = () => (typeof props.width === 'number' ? props.width + 'px' : 
   background: var(--bg-panel);
   border: 1px solid var(--kp-c);
   border-radius: var(--radius-md);
-  box-shadow: var(--kp-c-glow), 0 16px 48px rgba(0, 0, 0, 0.7);
+  box-shadow: var(--kp-c-glow), 0 16px 48px var(--shadow-drop-strong);
   overflow: hidden;
 }
 

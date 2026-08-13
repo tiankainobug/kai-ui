@@ -94,7 +94,7 @@ onUnmounted(() => {
 .kp-statistic--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-statistic--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-statistic--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-statistic--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-statistic--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 .kp-statistic--red     { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red); }
 
 /* 标题 */

@@ -207,7 +207,7 @@ const skeleton_events: Record<string, string>[] = [
   cursor: pointer;
   transition: all var(--transition-fast);
 }
-.kp-skeleton-btn:hover { background: rgba(0, 240, 255, 0.12); box-shadow: 0 0 8px rgba(0, 240, 255, 0.4); }
+.kp-skeleton-btn:hover { background: var(--cyan-fill); box-shadow: 0 0 8px var(--cyan-half); }
 
 .kp-skeleton-loaded-title {
   font-size: 15px;

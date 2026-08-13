@@ -221,10 +221,10 @@ onUnmounted(() => {
 }
 
 /* 颜色变量 */
-.kp-select--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: rgba(0, 240, 255, 0.12); }
-.kp-select--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: rgba(255, 46, 151, 0.12); }
-.kp-select--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: rgba(0, 255, 159, 0.12); }
-.kp-select--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4), 0 0 28px rgba(255, 247, 0, 0.2); --kp-c-fill: rgba(255, 247, 0, 0.12); }
+.kp-select--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan);    --kp-c-fill: var(--cyan-fill); }
+.kp-select--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); --kp-c-fill: var(--magenta-fill); }
+.kp-select--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green);   --kp-c-fill: var(--green-fill); }
+.kp-select--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); --kp-c-fill: var(--yellow-fill); }
 
 /* ========== 触发器 ========== */
 .kp-select__trigger {
@@ -314,7 +314,7 @@ onUnmounted(() => {
   background: var(--bg-elevated);
   border: 1px solid var(--kp-c);
   border-radius: var(--radius-sm);
-  box-shadow: var(--kp-c-glow), 0 8px 24px rgba(0, 0, 0, 0.6);
+  box-shadow: var(--kp-c-glow), 0 8px 24px var(--shadow-drop);
   overflow: hidden;
 }
 

@@ -55,7 +55,7 @@ withDefaults(defineProps<Props>(), {
 .kp-timeline--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-timeline--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-timeline--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-timeline--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-timeline--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 
 /* 每项:节点颜色覆盖 */
 .kp-timeline__item {
@@ -69,7 +69,7 @@ withDefaults(defineProps<Props>(), {
 .kp-timeline__item--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-timeline__item--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-timeline__item--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-timeline__item--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-timeline__item--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px var(--neon-yellow), 0 0 14px var(--yellow-half); }
 .kp-timeline__item--red     { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red); }
 
 /* 轴线列 */

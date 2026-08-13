@@ -80,8 +80,8 @@ const handle_click = (event: MouseEvent) => {
     0deg,
     transparent,
     transparent 2px,
-    rgba(0, 0, 0, 0.1) 2px,
-    rgba(0, 0, 0, 0.1) 4px
+    var(--scanline-color) 2px,
+    var(--scanline-color) 4px
   );
   pointer-events: none;
   opacity: 0;
@@ -96,13 +96,13 @@ const handle_click = (event: MouseEvent) => {
 
 /* ========== Primary · 青色渐变 ========== */
 .kp-btn--primary {
-  background: linear-gradient(135deg, rgba(0, 240, 255, 0.15), rgba(0, 240, 255, 0.05));
+  background: linear-gradient(135deg, var(--cyan-fill-strong), var(--cyan-fill-weak));
   border-color: var(--neon-cyan);
   color: var(--neon-cyan);
   text-shadow: 0 0 8px var(--neon-cyan);
 }
 .kp-btn--primary:hover:not(:disabled) {
-  background: linear-gradient(135deg, rgba(0, 240, 255, 0.25), rgba(0, 240, 255, 0.1));
+  background: linear-gradient(135deg, var(--cyan-half), var(--cyan-fill));
   box-shadow: var(--glow-cyan);
   transform: translateY(-1px);
 }
@@ -113,13 +113,13 @@ const handle_click = (event: MouseEvent) => {
 
 /* ========== Secondary · 品红渐变 ========== */
 .kp-btn--secondary {
-  background: linear-gradient(135deg, rgba(255, 46, 151, 0.15), rgba(255, 46, 151, 0.05));
+  background: linear-gradient(135deg, var(--magenta-fill-strong), var(--magenta-fill-weak));
   border-color: var(--neon-magenta);
   color: var(--neon-magenta);
   text-shadow: 0 0 8px var(--neon-magenta);
 }
 .kp-btn--secondary:hover:not(:disabled) {
-  background: linear-gradient(135deg, rgba(255, 46, 151, 0.25), rgba(255, 46, 151, 0.1));
+  background: linear-gradient(135deg, var(--magenta-half), var(--magenta-fill));
   box-shadow: var(--glow-magenta);
   transform: translateY(-1px);
 }
@@ -130,13 +130,13 @@ const handle_click = (event: MouseEvent) => {
 
 /* ========== Danger · 红色渐变 ========== */
 .kp-btn--danger {
-  background: linear-gradient(135deg, rgba(255, 0, 60, 0.15), rgba(255, 0, 60, 0.05));
+  background: linear-gradient(135deg, var(--red-fill-strong), var(--red-fill-weak));
   border-color: var(--neon-red);
   color: var(--neon-red);
   text-shadow: 0 0 8px var(--neon-red);
 }
 .kp-btn--danger:hover:not(:disabled) {
-  background: linear-gradient(135deg, rgba(255, 0, 60, 0.25), rgba(255, 0, 60, 0.1));
+  background: linear-gradient(135deg, var(--red-half), var(--red-fill));
   box-shadow: var(--glow-red);
   transform: translateY(-1px);
 }
@@ -152,13 +152,13 @@ const handle_click = (event: MouseEvent) => {
   border-color: transparent;
 }
 .kp-btn--ghost:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--overlay-hover);
   color: var(--text-primary);
-  border-color: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  border-color: var(--border-overlay);
+  box-shadow: 0 0 10px var(--overlay-hover);
 }
 .kp-btn--ghost:active:not(:disabled) {
-  background: rgba(255, 255, 255, 0.08);
+  background: var(--overlay-active);
 }
 
 /* ========== Disabled · 灰度置灰 ========== */

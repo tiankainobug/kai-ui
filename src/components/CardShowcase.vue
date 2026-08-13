@@ -128,7 +128,7 @@ const card_events: Record<string, string>[] = [
   cursor: pointer;
   transition: all var(--transition-fast);
 }
-.kp-card-btn:hover { background: rgba(0, 240, 255, 0.12); }
+.kp-card-btn:hover { background: var(--cyan-fill); }
 .kp-card-btn--ghost {
   border-color: var(--border-bright);
   color: var(--text-secondary);

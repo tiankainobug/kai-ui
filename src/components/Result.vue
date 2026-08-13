@@ -78,7 +78,7 @@ const icon_path = computed(() => icon_paths[props.status])
 .kp-result--cyan    { --kp-c: var(--neon-cyan);    --kp-c-glow: var(--glow-cyan); }
 .kp-result--magenta { --kp-c: var(--neon-magenta); --kp-c-glow: var(--glow-magenta); }
 .kp-result--green   { --kp-c: var(--neon-green);   --kp-c-glow: var(--glow-green); }
-.kp-result--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: 0 0 7px #fff700, 0 0 14px rgba(255, 247, 0, 0.4); }
+.kp-result--yellow  { --kp-c: var(--neon-yellow);  --kp-c-glow: var(--glow-yellow); }
 .kp-result--red     { --kp-c: var(--neon-red);     --kp-c-glow: var(--glow-red); }
 
 /* 图标 */
