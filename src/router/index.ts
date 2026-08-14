@@ -38,6 +38,9 @@ import CarouselShowcase from '@/components/CarouselShowcase.vue'
 import TimelineShowcase from '@/components/TimelineShowcase.vue'
 import ResultShowcase from '@/components/ResultShowcase.vue'
 import SegmentedShowcase from '@/components/SegmentedShowcase.vue'
+import MenuShowcase from '@/components/MenuShowcase.vue'
+import FormShowcase from '@/components/FormShowcase.vue'
+import TableShowcase from '@/components/TableShowcase.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -90,7 +93,10 @@ const router = createRouter({
         { path: 'carousel', name: 'preview-carousel', component: CarouselShowcase, meta: { title: '轮播' } },
         { path: 'timeline', name: 'preview-timeline', component: TimelineShowcase, meta: { title: '时间线' } },
         { path: 'result', name: 'preview-result', component: ResultShowcase, meta: { title: '结果页' } },
-        { path: 'segmented', name: 'preview-segmented', component: SegmentedShowcase, meta: { title: '分段控制器' } }
+        { path: 'segmented', name: 'preview-segmented', component: SegmentedShowcase, meta: { title: '分段控制器' } },
+        { path: 'menu', name: 'preview-menu', component: MenuShowcase, meta: { title: '导航菜单' } },
+        { path: 'form', name: 'preview-form', component: FormShowcase, meta: { title: '表单' } },
+        { path: 'table', name: 'preview-table', component: TableShowcase, meta: { title: '数据表格' } }
       ]
     }
   ]

@@ -26,6 +26,10 @@
   --space-lg: 24px;
   --space-xl: 40px;
 
+  /* ---- 布局:全局页头高度(sticky 吸附/预留空间复用) ----
+     header=padding 上下各 var(--space-md)(32) + 内容最高项按钮 34 + 底边线 1 = 67px */
+  --header-height: calc(var(--space-md) * 2 + 34px + 1px);
+
   /* ---- 发光档位(单层,浅色用) ---- */
   --glow-sm: 0 0 6px;
   --glow-md: 0 0 12px;
@@ -203,6 +207,9 @@
 html,
 body {
   height: 100%;
+  /* 预留滚动条空间:无论是否出现垂直滚动条,可用宽度恒定,
+     避免居中布局(.kp-main margin:0 auto)因滚动条进出而左右跳动(如按钮页短内容无滚动条) */
+  scrollbar-gutter: stable;
   overscroll-behavior: none; /* 关闭整页顶/底橡皮筋回弹,到边界立即停止 */
 }
 
