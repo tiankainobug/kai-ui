@@ -30,6 +30,8 @@ const page_count = computed(() => Math.max(1, Math.ceil(props.total / props.page
 
 // 跳转到指定页(钳制到有效范围)
 const go = (p: number) => {
+  // 空输入或非法内容回车时 parseInt 得到 NaN,直接忽略,避免把 NaN 发给父组件
+  if (!Number.isFinite(p)) return
   const target = Math.max(1, Math.min(page_count.value, p))
   if (target === props.modelValue) return
   emit('update:modelValue', target)

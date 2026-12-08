@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { watch, onUnmounted } from 'vue'
+import { lock_body_scroll, push_esc_layer } from './overlay'
 
 // 赛博朋克模态弹窗:遮罩 / 标题 / 自定义内容 / 确认取消 / ESC 关闭 / 滚动锁
 interface Props {
@@ -54,29 +55,34 @@ const handle_mask = () => {
   if (props.mask_closable) close()
 }
 
-// ESC 关闭
-const handle_keydown = (e: KeyboardEvent) => {
-  if (e.key === 'Escape' && props.modelValue) close()
+// 打开时锁定背景滚动并注册 ESC 关闭层,关闭时还原
+// 滚动锁带引用计数、ESC 按层级栈只关最上层,多弹层叠加时互不干扰
+let unlock_scroll: (() => void) | null = null
+let remove_esc_layer: (() => void) | null = null
+
+const open_layer = () => {
+  unlock_scroll = lock_body_scroll()
+  remove_esc_layer = push_esc_layer(close)
 }
 
-// 打开时锁定背景滚动并监听 ESC,关闭时还原
+const close_layer = () => {
+  unlock_scroll?.()
+  remove_esc_layer?.()
+  unlock_scroll = null
+  remove_esc_layer = null
+}
+
+// immediate:挂载时若初始即为打开状态,同样生效
 watch(
   () => props.modelValue,
   (visible) => {
-    if (visible) {
-      document.body.style.overflow = 'hidden'
-      document.addEventListener('keydown', handle_keydown)
-    } else {
-      document.body.style.overflow = ''
-      document.removeEventListener('keydown', handle_keydown)
-    }
-  }
+    if (visible) open_layer()
+    else close_layer()
+  },
+  { immediate: true }
 )
 
-onUnmounted(() => {
-  document.body.style.overflow = ''
-  document.removeEventListener('keydown', handle_keydown)
-})
+onUnmounted(close_layer)
 
 // 宽度归一化:数字转 px,字符串原样
 const width_val = () => (typeof props.width === 'number' ? props.width + 'px' : props.width)

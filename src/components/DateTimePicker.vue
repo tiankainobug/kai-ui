@@ -520,6 +520,7 @@ onBeforeUnmount(() => {
                 tabindex="-1"
                 @click="step_time(field.unit, 1)"
               >▲</button>
+              <!-- .stop 阻止按键冒泡到面板容器,避免日历键盘处理抢走焦点或篡改草稿日期 -->
               <input
                 class="kp-datetime__num"
                 type="text"
@@ -527,9 +528,9 @@ onBeforeUnmount(() => {
                 inputmode="numeric"
                 :value="field.value"
                 :aria-label="field.label"
-                @keydown.up.prevent="step_time(field.unit, 1)"
-                @keydown.down.prevent="step_time(field.unit, -1)"
-                @keydown.enter.prevent="commit_time(field.unit, $event)"
+                @keydown.up.stop.prevent="step_time(field.unit, 1)"
+                @keydown.down.stop.prevent="step_time(field.unit, -1)"
+                @keydown.enter.stop.prevent="commit_time(field.unit, $event)"
                 @wheel.prevent="on_time_wheel($event, field.unit)"
                 @change="commit_time(field.unit, $event)"
                 @focus="select_text"

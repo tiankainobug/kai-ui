@@ -47,9 +47,12 @@ const search_ref = ref<HTMLInputElement | null>(null)
 
 // 当前选中值归一化为数组,便于多选判断包含关系
 const value_arr = computed<(string | number)[]>(() => {
+  // 单选:modelValue 视为单值,排除 undefined / 空字符串 / 数组后包装
+  // 空字符串按"未选择"处理,配合 ref('') 初始化的常见写法显示 placeholder
   if (is_multiple.value) return Array.isArray(props.modelValue) ? [...props.modelValue] : []
-  // 单选:modelValue 视为单值,排除 undefined / 数组后包装
-  return props.modelValue === undefined || Array.isArray(props.modelValue) ? [] : [props.modelValue]
+  return props.modelValue === undefined || props.modelValue === '' || Array.isArray(props.modelValue)
+    ? []
+    : [props.modelValue]
 })
 
 // 是否有选中值
